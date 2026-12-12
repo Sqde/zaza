@@ -1,0 +1,20 @@
+name: 提出建议
+description: 告诉我们你希望用 Zāza 完成哪件事。
+body:
+  - type: markdown
+    attributes:
+      value: 反馈是公开的。请仅使用可公开的示例，移除设备资料、访问凭据和私人对话。
+  - type: textarea
+    id: use_case
+    attributes:
+      label: 你想完成什么
+      description: 描述当时的设备、使用场景和遇到的困难。
+    validations:
+      required: true
+  - type: textarea
+    id: expected_workflow
+    attributes:
+      label: 希望怎么操作
+      description: 描述你希望从哪里开始、做到什么结果。可以补充你现在的做法。
+    validations:
+      required: true
