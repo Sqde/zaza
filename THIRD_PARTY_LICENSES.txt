@@ -1,5 +1,5 @@
 Zāza third-party notices
-Package manifest SHA-256: c1c38373c5e1c3b6ce1a079f178d5621f8a7249a7b8614fa3da3b0c363a07c53
+Package manifest SHA-256: 58929fd461a4cbaee5395ec33e0107e4f5dd3271aa8339f1255c4cdb9ea9b83c
 
 binary-runtime/Node.js@22.23.2 (MIT)
   c738ae413cf561f174e34f6961f8ca458aae2369a73640dda6234c629b98bcc4
