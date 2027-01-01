@@ -4,12 +4,12 @@
 
 ## 下载安装
 
-适用于配备 Apple 芯片的 Mac。在 [GitHub Releases](https://github.com/Sqde/zaza/releases) 选择 **v0.3.1**，从同一页下载 [Zaza-0.3.1-macos-arm64.zip](https://github.com/Sqde/zaza/releases/download/v0.3.1/Zaza-0.3.1-macos-arm64.zip) 和 [SHA256SUMS](https://github.com/Sqde/zaza/releases/download/v0.3.1/SHA256SUMS)。
+适用于配备 Apple 芯片的 Mac。在 [GitHub Releases](https://github.com/Sqde/zaza/releases) 选择 **v0.3.2**，从同一页下载 [Zaza-0.3.2-macos-arm64.zip](https://github.com/Sqde/zaza/releases/download/v0.3.2/Zaza-0.3.2-macos-arm64.zip) 和 [SHA256SUMS](https://github.com/Sqde/zaza/releases/download/v0.3.2/SHA256SUMS)。
 
 在下载目录运行以下命令，逐字比对输出与清单中安装包对应的一行。若不一致，请停止安装。同一发布页的 `THIRD_PARTY_LICENSES.txt` 列出该版本的第三方许可证。
 
 ```sh
-shasum -a 256 Zaza-0.3.1-macos-arm64.zip
+shasum -a 256 Zaza-0.3.2-macos-arm64.zip
 ```
 
 - **首次使用**　解压后将 Zāza.app 移入「应用程序」，打开「概览」启动服务。按[使用说明](docs/usage.md)登录并绑定浏览器。
